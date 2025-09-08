@@ -1,0 +1,71 @@
+.name-col {
+  display: flex;
+  align-items: center;
+}
+.name-details .username {
+  font-weight: bold;
+  color: #333;
+}
+.name-details .handle {
+  font-size: 0.9em;
+  color: #6c757d;
+}
+
+.badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+.success {
+  background-color: #168e5a;
+  color: white;
+  padding: 5px 20px;
+  border-radius: 30px;
+  text-align: center;
+  margin: 10px 0px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.warning {
+  background-color: #f9c109f9;
+  color: #000000;
+  padding: 5px 20px;
+  border-radius: 30px;
+  text-align: center;
+  margin: 10px 0px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.secondary {
+  background-color: #929190f9;
+  color: white;
+  padding: 5px 20px;
+  border-radius: 30px;
+  text-align: center;
+  margin: 10px 0px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.action-icons i {
+  font-size: 1.2rem;
+  margin: 0 8px;
+  cursor: pointer;
+  color: #6c757d;
+}
+.action-icons i:hover {
+  color: #333;
+}
+
+.modal-header {
+  background: linear-gradient(to right, #d50000, #960b25);
+}
+
+.profile-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+}

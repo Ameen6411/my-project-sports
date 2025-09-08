@@ -1,0 +1,77 @@
+.header-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.table thead th {
+  border-bottom: none;
+  padding: 15px;
+  font-size: 1.1rem;
+  background: linear-gradient(to top, #d50000, #960b25);
+  color: white;
+}
+.table thead th:first-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.table thead th:last-child {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.table tbody td {
+  vertical-align: middle;
+  padding: 12px 15px;
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.add-button {
+  background: linear-gradient(to right, #d50000, #960b25);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.add-button i {
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+.add-button:hover {
+  background-color: #c02231;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.add-button:active {
+  background-color: #a71d2a;
+  transform: translateY(1px);
+}
+
+@media (max-width: 767.98px) {
+  .header-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .add-button {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>details</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/page/layout.css" />
+    <link rel="stylesheet" href="../css/page/profile.css" />
+    <link rel="stylesheet" href="../css/page/index.css" />
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  </head>
+  <body>
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu">
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <h4 class="mb-0">ป. ฅนชายเลน</h4>
+        </div>
+        <hr class="bg-light" />
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <div class="text-category-title">General</div>
+          </li>
+          <li>
+            <a class="nav-link" href="../index/index.html">
+              <i class="fas fa-th-large"></i> Dashboard
+            </a>
+          </li>
+          <li>
+            <div class="text-category-title">Manegemant</div>
+          </li>
+          <li>
+            <a class="nav-link active" href="../boxing/boxing.html">
+              <i class="fas fa-users"></i> นักมวย
+            </a>
+          </li>
+          <li>
+            <div class="text-category-title">Settings</div>
+          </li>
+          <li>
+            <a class="nav-link" href="../user/permissions.html">
+              <i class="fas fa-bell"></i> สิทธิ์การเข้าถึง
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="../account/account.html">
+              <i class="fas fa-user-circle"></i> Account
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="../user/user.html">
+              <i class="fas fa-users"></i> Users
+            </a>
+          </li>
+        </ul>
+        <div class="mt-auto">
+          <ul class="nav">
+            <li class="nav-item">
+              <a class="nav-link" href="../login/login.html">
+                <i class="fas fa-sign-out-alt"></i> Log Out
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar-top">
+      <button
+        class="navbar-toggler d-flex d-md-none"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasMenu"
+        aria-controls="offcanvasMenu"
+      >
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="user-profile">
+        <span>Olivia Wilson <br /><small>Silver Member</small></span>
+        <img src="../components/img/boxing1.jpg" alt="User Avatar" />
+      </div>
+    </nav>
+    <div class="content">
+      <div class="card-list-wrapper">
+        <div class="row g-3">
+          <!-- Sidebar -->
+          <div class="col-md-3 menu-content text-center mt-6">
+            <div class="d-flex justify-content-center align-items-center">
+              <div class="position-relative profile-container">
+                <img
+                  src="../components/img/boxing1.jpg"
+                  alt="Profile"
+                  class="img-fluid rounded-circle w-100 h-100 object-fit-cover"
+                />
+                <span class="camera-icon">
+                  <i class="fa fa-camera fs-5 text-secondary"></i>
+                </span>
+              </div>
+            </div>
+            <div class="mt-4 fs-3" contenteditable="true">ฉายา</div>
+            <div class="d-flex justify-content-center mt-2">
+              <select
+                class="form-select form-select-sm text-secondary w-auto"
+                aria-label="เลือกสถานะ"
+              >
+                <option selected>สถานะ</option>
+                <option value="out">ออกจากค่าย</option>
+                <option value="in">อยู่ในค่าย</option>
+              </select>
+            </div>
+            <div class="container text-center mt-5">
+                  <div class="d-flex justify-content-center flex-wrap">
+                        <div class="circle-card text-primary">
+                              <span><a contenteditable="true">10</a><br><small>ชนะ</small></span>
+                        </div>
+                        <div class="circle-card text-warning">
+                              <span><a contenteditable="true">7</a><br><small>เสมอ</small></span>
+                        </div>
+                        <div class="circle-card text-danger">
+                              <span><a contenteditable="true">9</a><br><small>แพ้</small></span>
+                        </div>
+                  </div>
+            </div>
+            <hr />
+            <ul class="nav flex-column text-start d-none d-md-block">
+              <li class="nav-item mb-4 mt-3">
+                <a
+                  class="my-nav-link d-flex align-items-center gap-2 text-white rounded-2"
+                  href="profile.html"
+                >
+                  <i class="fas fa-user"></i>
+                  <span>Profile</span>
+                </a>
+              </li>
+              <li class="nav-item mb-4">
+                <a
+                  class="my-nav-link d-flex align-items-center gap-2 text-white rounded-2"
+                  href="family.html"
+                >
+                  <i class="fas fa-users"></i>
+                  <span>Family</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="my-nav-link d-flex align-items-center gap-2 text-white rounded-2 active"
+                  href="inbody.html"
+                >
+                  <i class="fas fa-child"></i>
+                  <span>InBody</span>
+                </a>
+              </li>
+            </ul>
+            <!-- Dropdown (Mobile) -->
+            <div class="d-block d-md-none px-4 mb-3">
+              <select
+                class="form-select bg-secondary text-white"
+                id="tabSelector"
+                onchange="switchTab(this.value)"
+              >
+                <option value="#">Profile</option>
+                <option value="#">Family</option>
+                <option value="#" selected>InBody</option>
+              </select>
+            </div>
+          </div>
+          <!-- Form -->
+          <div class="col-12 col-md-9">
+            <div class="border border-secondary rounded-4 p-3 detail-content">
+              <div class="d-flex justify-content-end mt-3">
+                <button class="btn btn-secondary me-2">Edit</button>
+                <button class="btn btn-outline-secondary">Save</button>
+              </div>
+
+              <div class="row mb-3 mt-3">
+                <div class="col-md-3"><strong>Height:</strong> 156.9 cm</div>
+                <div class="col-md-3"><strong>Age:</strong> 51</div>
+                <div class="col-md-3"><strong>Gender:</strong> Male</div>
+                <div class="col-md-3"><strong>Date:</strong> 2023-03-15</div>
+              </div>
+              <div class="row g-4">
+                  <!-- คอลัมน์ซ้าย -->
+                  <div class="col-md-8">
+                    <!-- ตารางองค์ประกอบร่างกาย -->
+                    <h5 class="mt-5">การวิเคราะห์องค์ประกอบของร่างกาย</h5>
+                    <div class="table-responsive">
+                      <table class="table table-bordered align-middle text-center">
+                        <thead class="table-light">
+                          <tr>
+                            <th></th>
+                            <th>ค่า</th>
+                            <th>ปริมาณน้ำในร่างกายทั้งหมด</th>
+                            <th>มวลกล้ามเนื้อ</th>
+                            <th>มวลกายไม่รวมไขมัน</th>
+                            <th>น้ำหนัก</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>ปริมาณน้ำในร่างกายทั้งหมด (L)</td>
+                            <td>27.6<div class="value-range">(27.0 ~ 33.0)</div></td>
+                            <td rowspan="1">27.6</td>
+                            <td rowspan="2" class="no-border-left">35.2<div class="value-range">(34.7 ~ 42.3)</div></td>
+                            <td rowspan="3" class="no-border-left">37.4<div class="value-range">(36.7 ~ 44.8)</div></td>
+                            <td rowspan="4" class="no-border-left">59.1<div class="value-range">(45.0 ~ 60.8)</div></td>
+                          </tr>
+                          <tr><td>โปรตีน (kg)</td><td>7.1<div class="value-range">(7.2 ~ 8.8)</div></td></tr>
+                          <tr><td>แร่ธาตุ (kg)</td><td>2.65<div class="value-range">(2.49 ~ 3.05)</div></td></tr>
+                          <tr><td>มวลไขมันในร่างกาย (kg)</td><td>21.7<div class="value-range">(10.6 ~ 16.9)</div></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <!-- การวิเคราะห์กล้ามเนื้อและไขมัน -->
+                    <h5 class="mt-4">การวิเคราะห์กล้ามเนื้อและไขมัน</h5>
+                    <div class="d-flex flex-row gap-5">
+                        <div class="text-center">น้ำหนัก: <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ต่ำ</div>
+                        <div class="text-center">มวลกล้ามเนื้อโครงร่าง: <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สูง</div>
+                        <div class="text-center">มวลไขมันในร่างกาย: <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ปกติ</div>
+                    </div>
+                    <div id="muscleFatChart"></div>
+
+                    <!-- การวิเคราะห์ภาวะอ้วน -->
+                    <h5 class="mt-4">การวิเคราะห์ภาวะอ้วน</h5>
+                    <div class="row">
+                      <div class="col-6">
+                        <div id="bmiChart"></div>
+                        <div class="text-center"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ปกติ</div>
+                      </div>
+                      <div class="col-6">
+                        <div id="obesityChart"></div>
+                        <div class="text-center"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สูง</div>
+                      </div>
+                    </div>
+
+                    <h5 class="mt-4">การวิเคราะห์อัตราส่วน ECW</h5>
+                    <div class="row">
+                        <div class="col-8">
+                              <div id="ecwChart"></div>
+                        </div>
+                        <div class="col-3">
+                              <div class="row">
+                                    <div class="col-6">ทั่วร่างกาย:</div>
+                                    <div class="col-6 text-end"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สูง</div>
+                              </div>
+                              <div class="row">
+                                    <div class="col-6">แขนขวา:</div>
+                                    <div class="col-6 text-end"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ปกติ</div>
+                              </div>
+                              <div class="row">
+                                    <div class="col-6">แขนซ้าย:</div>
+                                    <div class="col-6 text-end"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สูง</div>
+                              </div>
+                              <div class="row">
+                                    <div class="col-6">ลำตัว:</div>
+                                    <div class="col-6 text-end"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ต่ำ</div>
+                              </div>
+                              <div class="row">
+                                    <div class="col-6">ขาขวา:</div>
+                                    <div class="col-6 text-end"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ต่ำ</div>
+                              </div>
+                              <div class="row">
+                                    <div class="col-6">ขาซ้าย:</div>
+                                    <div class="col-6 text-end"><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สูง</div>
+                              </div>
+                        </div>
+                    </div>
+
+                    <h5 class="mt-4">การวิเคราะห์องค์ประกอบของร่างกาย</h5>
+                    <div class="row">
+                        <div class="col-8">
+                              <div id="bodyCompositionChart"></div>
+                        </div>
+                        <div class="col-3">
+                              <!-- Dropdown -->
+                              <div class="mb-3">
+                              <label for="dataSelect" class="form-label">เลือกประเภทข้อมูล:</label>
+                              <select class="form-select" id="dataSelect" onchange="showData(this.value)">
+                                    <option value="leanMass">มวลกายไม่รวมไขมัน</option>
+                                    <option value="fatMass">มวลไขมัน</option>
+                                    <option value="icw">น้ำในเซลล์</option>
+                                    <option value="ecw">น้ำนอกเซลล์</option>
+                              </select>
+                              </div>
+
+                              <!-- ข้อมูลแต่ละกลุ่ม -->
+                              <div id="leanMass" class="data-group">
+                                    <div class="row"><div class="col-6">ทั่วร่างกาย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">แขนขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ปกติ</div></div>
+                                    <div class="row"><div class="col-6">แขนซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">ลำตัว:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                              </div>
+
+                              <div id="fatMass" class="data-group d-none">
+                                    <div class="row"><div class="col-6">ทั่วร่างกาย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">แขนขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ปกติ</div></div>
+                                    <div class="row"><div class="col-6">แขนซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">ลำตัว:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                              </div>
+
+                              <div id="icw" class="data-group d-none">
+                                    <div class="row"><div class="col-6">ทั่วร่างกาย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">แขนขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ปกติ</div></div>
+                                    <div class="row"><div class="col-6">แขนซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">ลำตัว:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                              </div>
+
+                              <div id="ecw" class="data-group d-none">
+                                    <div class="row"><div class="col-6">ทั่วร่างกาย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">แขนขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ปกติ</div></div>
+                                    <div class="row"><div class="col-6">แขนซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                                    <div class="row"><div class="col-6">ลำตัว:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาขวา:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> ต่ำ</div></div>
+                                    <div class="row"><div class="col-6">ขาซ้าย:</div><div class="col-6 text-end"><input class="form-check-input" type="checkbox" checked disabled> สูง</div></div>
+                              </div>
+                        </div>
+                    </div>
+
+                    <h5 class="mt-5">สรุปองค์ประกอบของร่างกาย</h4>
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle text-center">
+                        <thead>
+                          <tr>
+                            <th></th>
+                            <th>มวลกายไม่รวมไขมัน</th>
+                            <th>มวลไขมัน</th>
+                            <th>น้ำในเซลล์</th>
+                            <th>น้ำนอกเซลล์</th>
+                            <th>ปริมาณน้ำในร่างกาย</th>
+                            <th>น้ำนอกเซลล์/ปริมาณน้ำในร่างกายทั้งหมด</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td class="title-col">แขนข้างซ้าย</td>
+                            <td>1.97 kg</td>
+                            <td>2.00 kg</td>
+                            <td>18.5 L</td>
+                            <td>6.41 L</td>
+                            <td>6.41 L</td>
+                            <td>2.5</td>
+                          </tr>
+                          <tr>
+                            <td class="title-col">แขนข้างขวา</td>
+                            <td>1.97 kg</td>
+                            <td>2.00 kg</td>
+                            <td>18.5 L</td>
+                            <td>6.41 L</td>
+                            <td>6.41 L</td>
+                            <td>2.5</td>
+                          </tr>
+                          <tr>
+                            <td class="title-col">ลำตัว</td>
+                            <td>1.97 kg</td>
+                            <td>2.00 kg</td>
+                            <td>18.5 L</td>
+                            <td>6.41 L</td>
+                            <td>6.41 L</td>
+                            <td>2.5</td>
+                          </tr>
+                          <tr>
+                            <td class="title-col">ขาข้างซ้าย</td>
+                            <td>1.97 kg</td>
+                            <td>2.00 kg</td>
+                            <td>18.5 L</td>
+                            <td>6.41 L</td>
+                            <td>6.41 L</td>
+                            <td>2.5</td>
+                          </tr>
+                          <tr>
+                            <td class="title-col">ขาข้างขวา</td>
+                            <td>1.97 kg</td>
+                            <td>2.00 kg</td>
+                            <td>18.5 L</td>
+                            <td>6.41 L</td>
+                            <td>6.41 L</td>
+                            <td>2.5</td>
+                          </tr>
+                          <tr>
+                            <td class="title-col">ทั่วร่างกาย</td>
+                            <td>1.97 kg</td>
+                            <td>2.00 kg</td>
+                            <td>18.5 L</td>
+                            <td>6.41 L</td>
+                            <td>6.41 L</td>
+                            <td>2.5</td>
+                          </tr>
+                          <tr>
+                            <td class="title-col">น้ำหนัก</td>
+                            <td colspan="2">1.97 kg</td>
+                            <td colspan="4" class="text-start">*ความแตกต่างระหว่างค่าของร่างกายทั้งหมดและผลรวมของมวลกายที่ไม่รวมไขมัน</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                  <!-- คอลัมน์ขวา -->
+                  <div class="col-md-4">
+                      <h5 class="mt-5">คะแนน InBody: <strong>67 / 100</strong></h5>
+                      <div id="inbodyScoreChart"></div> 
+
+                      <h5 class="mt-5">พื้นที่ไขมันในช่องท้อง</h5>
+                      <div id="chart1"></div> 
+
+                      <h5 class="mt-5">แนวทางการควบคุมน้ำหนัก</h5>
+                      <div class="row mb-1 mt-3">
+                        <div class="col-6">น้ำหนักเป้าหมาย</div>
+                        <div class="col-6 text-end">53.0 kg</div>
+                      </div>
+                      <div class="row mb-1">
+                        <div class="col-6">การควบคุมน้ำหนัก</div>
+                        <div class="col-6 text-end">-6.1 kg</div>
+                      </div>
+                      <div class="row mb-1">
+                        <div class="col-6">การควบคุมไขมัน</div>
+                        <div class="col-6 text-end">-9.5 kg</div>
+                      </div>
+                      <div class="row mb-1">
+                        <div class="col-6">การควบคุมกล้ามเนื้อ</div>
+                        <div class="col-6 text-end">+3.4 kg</div>
+                      </div>
+
+                      <h5 class="mt-5">การประเมินทางโภชนาการ</h5>
+                      <div class="d-flex align-items-start mb-2 mt-3">
+                        <div class="evaluation-label me-3">โปรตีน</div>
+                        <div class="checkbox-group d-flex flex-row gap-3">
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ปกติ</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ไม่เพียงพอ</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> มากเกินไป</div>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-start mb-2">
+                        <div class="evaluation-label me-3">แร่ธาตุ</div>
+                        <div class="checkbox-group d-flex flex-row gap-3">
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ปกติ</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ไม่เพียงพอ</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> มากเกินไป</div>
+                        </div>
+                      </div>
+
+                      <div class="d-flex align-items-start mb-2">
+                        <div class="evaluation-label me-3">ไขมันในร่างกาย</div>
+                        <div class="checkbox-group d-flex flex-row gap-3">
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> ปกติ</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ไม่เพียงพอ</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> มากเกินไป</div>
+                        </div>
+                      </div>
+
+                      <h5 class="mt-5">การประเมินความสมดุลของร่างกาย</h5>
+                      <div class="d-flex align-items-start mb-2 mt-3">
+                        <div class="evaluation-label me-3">แขน</div>
+                        <div class="checkbox-group d-flex flex-row gap-3">
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สมดุล</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ขาดสมดุลน้อย</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ขาดสมดุลมาก</div>
+                        </div>
+                      </div>
+
+                      <div class="d-flex align-items-start mb-2">
+                        <div class="evaluation-label me-3">ขา</div>
+                        <div class="checkbox-group d-flex flex-row gap-3">
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สมดุล</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ขาดสมดุลน้อย</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ขาดสมดุลมาก</div>
+                        </div>
+                      </div>
+
+                      <div class="d-flex align-items-start mb-2">
+                        <div class="evaluation-label me-3">แขน-ขา</div>
+                        <div class="checkbox-group d-flex flex-row gap-3">
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" checked disabled> สมดุล</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ขาดสมดุลน้อย</div>
+                          <div><input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled" disabled> ขาดสมดุลมาก</div>
+                        </div>
+                      </div>
+
+                      <h5 class="mt-5">ข้อมูลเพิ่มเติม</h5>
+                      <div class="row">
+                        <div class="col-6">ปริมาณน้ำในเซลล์</div>
+                        <div class="col-6 text-end">16.6 L <span class="text-range">(16.7 ~ 20.5)</span></div>
+                        </div>
+                      <div class="row">
+                        <div class="col-6">ปริมาณน้ำนอกเซลล์</div>
+                        <div class="col-6 text-end">11.0 L <span class="text-range">(10.2 ~ 13.5)</span></div>
+                      </div>
+                      <div class="row">
+                        <div class="col-6">อัตราการเผาผลาญพลังงานพื้นฐาน</div>
+                        <div class="col-6 text-end">1178 kcal <span class="text-range">(1255 ~ 1451)</span></div>
+                      </div>
+                      <div class="row">
+                        <div class="col-6">อัตราส่วนเอว/สะโพก</div>
+                        <div class="col-6 text-end">0.97 <span class="text-range">(0.75 ~ 0.9)</span></div>
+                      </div>
+                      <div class="row">
+                        <div class="col-6">ระดับไขมันในช่องท้อง</div>
+                        <div class="col-6 text-end">12 <span class="text-range">(1 ~ 9)</span></div>
+                      </div>
+                      <div class="row">
+                        <div class="col-6">มวลเชลล์ร่างกาย</div>
+                        <div class="col-6 text-end">2.20 kg <span class="text-range">(2.05 ~ 2.51)</span></div>
+                      </div>
+                      <div class="row">
+                        <div class="col-6">ดัชนีกล้ามเนื้อโครงร่าง</div>
+                        <div class="col-6 text-end">23.7 kg <span class="text-range">(23.9 ~ 29.3)</span></div>
+                      </div>
+
+                      <h5 class="mt-5">การประเมินภาวะมวลกล้ามเนื้อน้อย</h5>
+                      <div class="row mb-1 mt-3">
+                        <div class="col-6">SMI</div>
+                        <div class="col-6 text-end">6.0 kg/m² <span class="text-range"> ( < 2.51)</span></div>
+                      </div>
+                      <div class="row mb-1">
+                        <div class="col-6">HGS</div>
+                        <div class="col-6 text-end">-6.1 kg <span class="text-range"> ( < 2.51)</span></div>
+                      </div>
+
+                      <h5 class="mt-5">มุมเฟสของร่างกายทั้งหมด</h5>
+                      <div class="row mb-1 mt-3">
+                        <div class="col-6">Φ ( °)</div>
+                        <div class="col-6 text-end">5.4°</div>
+                      </div>
+
+                      <h5 class="mt-5">ความต้านทาน</h5>
+                      <div id="chart2"></div>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+    var options1 = {
+              chart: {
+                    type: "bar",
+                    height: 250,
+              },
+              series: [
+                    {
+                    name: "ค่ามวลกล้ามเนื้อและไขมัน (kg)",
+                    data: [59.1, 19.7, 21.7],
+                    },
+              ],
+              xaxis: {
+                    categories: ["น้ำหนัก", "มวลกล้ามเนื้อโครงร่าง", "มวลไขมันในร่างกาย"],
+              },
+              colors: ["#FEB019"],
+              
+        };
+        new ApexCharts(document.querySelector("#muscleFatChart"), options1).render();
+
+        var options2 = {
+              chart: {
+                    type: "radialBar",
+                    height: 300
+              },
+              series: [24.0],
+              labels: ["ดัชนีมวลกาย"],
+              colors: ["#775DD0"],
+              plotOptions: {
+                    radialBar: {
+                    dataLabels: {
+                    name: {
+                          fontSize: '16px'
+                    },
+                    value: {
+                          fontSize: '14px',
+                          formatter: function (val) {
+                          return val + " kg/m²";
+                          }
+                    }
+                    }
+                    }
+              }
+        };
+        new ApexCharts(document.querySelector("#bmiChart"), options2).render();
+
+        var options3 = {
+              chart: {
+              type: "radialBar",
+              height: 300,
+              },
+              series: [36.7],
+              labels: ["ไขมันในร่างกาย"],
+              colors: ["#FF4560"],
+        };
+        new ApexCharts(document.querySelector("#obesityChart"), options3).render();
+
+        var options4 = {
+              chart: {
+                    type: 'line',
+                    height: 300
+              },
+              series: [
+                    {
+                    name: 'อัตราส่วน ECW',
+                    data: [0.389, 0.380, 0.381, 0.399, 0.402, 0.403]
+                    }
+              ],
+              xaxis: {
+                    categories: ['ทั่วร่างกาย','แขนขวา', 'แชนซ้าย', 'ลำตัว', 'ขาขวา', 'ขาซ้าย']
+              },
+              stroke: { width: 3 },
+              markers: { size: 4 },
+              colors: ['#FF6384', '#36A2EB']
+        };
+        new ApexCharts(document.querySelector("#ecwChart"), options4).render();
+
+        var options5 = {
+              chart: {
+              type: 'bar',
+              height: 400,
+              },
+              plotOptions: {
+              bar: {
+              horizontal: false,
+              columnWidth: '60%',
+              endingShape: 'rounded'
+              }
+              },
+              dataLabels: { enabled: false },
+              series: [
+              { name: 'มวลกายไม่รวมไขมัน (kg)', data: [1.97, 1.97, 1.97, 1.97, 1.97, 1.97] },
+              { name: 'มวลไขมัน (kg)', data: [2.00, 2.00, 2.00, 2.00, 2.00, 2.00] },
+              { name: 'น้ำในเซลล์ (L)', data: [18.5, 18.5, 18.5, 18.5, 18.5, 18.5] },
+              { name: 'น้ำนอกเซลล์ (L)', data: [6.41, 6.41, 6.41, 6.41, 6.41, 6.41] }
+              ],
+              xaxis: {
+              categories: ['แขนซ้าย', 'แขนขวา', 'ลำตัว', 'ขาซ้าย', 'ขาขวา', 'ทั่วร่างกาย']
+              },
+              yaxis: {
+              title: { text: 'หน่วย (kg หรือ L)' }
+              },
+              legend: { position: 'top' },
+              tooltip: { shared: true, intersect: false }
+        };
+        new ApexCharts(document.querySelector("#bodyCompositionChart"), options5).render();
+
+        var options6 = {
+              chart: {
+                    type: 'radialBar',
+                    height: 200
+              },
+              series: [67],
+              labels: ['คะแนน InBody'],
+              colors: ['#775DD0']
+        };
+        new ApexCharts(document.querySelector("#inbodyScoreChart"), options6).render();
+
+        var options7 = {
+              chart: {
+                    type: 'scatter',
+                    height: 400,
+                    zoom: { enabled: false }
+              },
+              series: [
+                    {
+                    name: "Range",
+                    data: [
+                    [20, 30], [25, 50], [30, 70], [35, 90], [40, 110], [45, 125],
+                    [50, 140], [55, 150], [60, 160], [65, 165], [70, 170], [75, 170]
+                    ]
+                    },
+                    {
+                    name: "Your VFA",
+                    data: [[58, 128]]
+                    }
+              ],
+              xaxis: {
+                    title: { text: 'อายุ' },
+                    min: 15,
+                    max: 85
+              },
+              yaxis: {
+                    title: { text: 'VFA (cm²)' },
+                    min: 0,
+                    max: 200,
+                    tickAmount: 5
+              },
+              markers: {
+                    size: [4, 8],
+                    colors: ['#ccc', '#000'],
+                    strokeColors: ['#ccc', '#000'],
+                    strokeWidth: 2
+              },
+              annotations: {
+                    yaxis: [{
+                    y: 100,
+                    borderColor: '#999',
+                    label: {
+                    text: '100',
+                    style: {
+                          color: "#fff",
+                          background: "#999"
+                    }
+                    }
+                    }],
+                    point: [{
+                    x: 58,
+                    y: 128,
+                    marker: {
+                    size: 8,
+                    fillColor: '#000',
+                    strokeColor: '#fff',
+                    strokeWidth: 2,
+                    radius: 2
+                    },
+                    label: {
+                    text: '128.0',
+                    offsetY: -20,
+                    style: {
+                          background: 'transparent',
+                          color: '#000',
+                          fontSize: '16px',
+                          fontWeight: 'bold'
+                    }
+                    }
+                    }]
+              },
+              fill: {
+                    opacity: [0.15, 1]
+              },
+              legend: { show: false }
+        };
+        new ApexCharts(document.querySelector("#chart1"), options7).render();
+
+        const options8 = {
+              chart: {
+                    type: 'line',
+                    height: 350
+              },
+              series: [
+                    { name: "5 kHz", data: [4.5, 4.8, 0, 4.2, 4.6, 2] },
+                    { name: "50 kHz", data: [4.2, 4.6, 0, 4.0, 4.4, 1.8] },
+                    { name: "250 kHz", data: [3.9, 4.3, 0, 3.8, 4.2, 1.5] },
+                    { name: "500 kHz", data: [3.5, 4.0, 0, 3.6, 4.0, 1.2] }
+              ],
+              xaxis: {
+                    categories: ['แขนซ้าย', 'แขนขวา', 'ลำตัว', 'ขาซ้าย', 'ขาขวา', 'ลำตัว']
+              },
+              yaxis: {
+                    title: { text: "Z(Ω)" },
+                    min: 0,
+                    max: 5,
+                    tickAmount: 5
+              },
+              stroke: { width: 2 },
+              markers: { size: 4 },
+              legend: {
+                    position: 'right',
+                    offsetY: 40
+              }
+        };
+        new ApexCharts(document.querySelector("#chart2"), options8).render();
+    </script>
+    <script>
+    function switchTab(tabId) {
+          var tabTrigger = new bootstrap.Tab(
+            document.querySelector(`a[href="${tabId}"]`)
+          );
+          tabTrigger.show();
+        }
+    </script>
+    <script>
+    function showData(selectedId) {
+        const groups = document.querySelectorAll(".data-group");
+        groups.forEach(group => {
+              group.classList.add("d-none");
+        });
+
+        const target = document.getElementById(selectedId);
+        if (target) {
+              target.classList.remove("d-none");
+        }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
